@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sample Site Neil</title>
+
+    <style>
+      body {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+      }
+
+      .hero-section {
+        width: 100%;
+        height: 100vh;
+        background-color: black;
+      }
+
+      .video-background {
+        aspect-ratio: 4/5;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="hero-section">
+        <video class="video-background" playsinline autoplay muted loop>
+          <source
+            src="https://cdn.sanity.io/files/oyqcucqm/production/c26cbcc859ed0a47efbd4aada6d41cd4ca88956b.mp4"
+          />
+        </video>
+      </section>
+    </main>
+  </body>
+</html>
